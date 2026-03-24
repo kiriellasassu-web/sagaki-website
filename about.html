@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Sagaki Precision Scales & POS</title>
+  <meta name="description" content="About Sagaki — our story, vision, mission and comprehensive services for businesses in Sri Lanka." />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* About Page Specific Styles */
+    .hero-section {
+      background: linear-gradient(135deg, #e9f2ff 0%, rgba(13, 110, 253, 0.05) 100%);
+      padding: 60px 0;
+      border-bottom: 2px solid rgba(13, 110, 253, 0.15);
+    }
+
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 2rem;
+      border-radius: 12px;
+      background: white;
+      border: 2px solid rgba(13, 110, 253, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(13, 110, 253, 0.15);
+      border-color: #0d6efd;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0d6efd;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-size: 0.95rem;
+      color: #6c757d;
+      font-weight: 600;
+    }
+
+    .service-card {
+      padding: 2rem;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--lightblue) 0%, white 100%);
+      border: 1.5px solid rgba(13, 110, 253, 0.1);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 16px 32px rgba(13, 110, 253, 0.15);
+      border-color: #0d6efd;
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      background: #0d6efd;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover .service-icon {
+      transform: scale(1.1) rotate(5deg);
+      background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    }
+
+    .value-item {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      border-left: 4px solid #0d6efd;
+      transition: all 0.3s ease;
+    }
+
+    .value-item:hover {
+      transform: translateX(8px);
+      box-shadow: 0 8px 16px rgba(13, 110, 253, 0.1);
+    }
+
+    .value-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      background: #e9f2ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0d6efd;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-header h2 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0b1a2b;
+      margin-bottom: 1rem;
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+      color: #6c757d;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      margin-bottom: 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(13, 110, 253, 0.15);
+      transition: all 0.3s ease;
+    }
+
+    .faq-item .btn {
+      text-align: left;
+      padding: 1.5rem;
+      font-weight: 600;
+      color: #0b1a2b;
+      transition: all 0.3s ease;
+    }
+
+    .faq-item .btn:hover {
+      background-color: #e9f2ff;
+    }
+
+    .faq-item .collapse-header {
+      cursor: pointer;
+    }
+
+    .faq-body {
+      padding: 0 1.5rem 1.5rem;
+      color: #6c757d;
+      line-height: 1.8;
+    }
+
+    .timeline {
+      position: relative;
+      padding: 2rem 0;
+    }
+
+    .timeline-item {
+      display: flex;
+      margin-bottom: 2rem;
+      gap: 2rem;
+      position: relative;
+    }
+
+    .timeline-dot {
+      width: 20px;
+      height: 20px;
+      background: #0d6efd;
+      border-radius: 50%;
+      margin-top: 0.5rem;
+      flex-shrink: 0;
+      border: 4px solid white;
+      box-shadow: 0 0 0 2px #0d6efd;
+    }
+
+    .timeline-content {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border-left: 3px solid #0d6efd;
+      flex: 1;
+    }
+
+    .team-member {
+      text-align: center;
+      padding: 2rem;
+      border-radius: 12px;
+      background: white;
+      border: 1px solid rgba(13, 110, 253, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .team-member:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(13, 110, 253, 0.15);
+    }
+
+    .team-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      margin: 0 auto 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 2rem;
+      }
+
+      .section-header h2 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header shadow-sm bg-white">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/SDSlogo.png" alt="Sagaki logo" class="logo me-2" width="48" height="48" />
+        <span class="brand-title">SAGAKI</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="mx-auto search-form-wrapper">
+          <form class="d-flex search-form" role="search">
+            <div class="search-input-container position-relative flex-grow-1">
+              <input class="form-control form-control-sm" type="search" id="searchInput" placeholder="Search products..." aria-label="Search" autocomplete="off">
+              <div id="searchSuggestions" class="search-suggestions position-absolute w-100">
+                <!-- Suggestions will appear here -->
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-primary ms-2" type="button" id="searchBtn">
+              <i class="bi bi-search"></i>
+            </button>
+          </form>
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+              <i class="bi bi-box-arrow-in-right"></i> Login
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">
+              <i class="bi bi-person-plus"></i> Sign up
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-outline-primary position-relative" id="favoritesBtn" data-bs-toggle="modal" data-bs-target="#favoritesModal">
+              <i class="bi bi-heart"></i> Favorites
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="favCount" style="display:none;">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-primary position-relative" id="cartBtn" data-bs-toggle="modal" data-bs-target="#cartModal">
+              <i class="bi bi-cart3"></i> Cart
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount" style="display:none;">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h1>About Sagaki</h1>
+            <p class="lead">Founded to serve retailers, restaurants and industrial customers across Sri Lanka, Sagaki brings together trusted weighing hardware and practical point-of-sale solutions so businesses can operate with confidence and accuracy.</p>
+            <div class="d-flex gap-2 mt-4">
+              <a class="btn btn-primary btn-lg" href="#our-story">Learn Our Story</a>
+              <a class="btn btn-outline-primary btn-lg" href="products.html">Explore Products</a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="px-4">
+              <i class="bi bi-building" style="font-size: 6rem; color: #0d6efd; opacity: 0.1;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="stat-card">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="stat-card">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="stat-card">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Satisfaction Guarantee</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="our-story" class="py-5 bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Story</h2>
+          <p>From a small startup to a trusted partner for hundreds of businesses</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h5>2009 - The Beginning</h5>
+              <p>Started with a vision to provide accurate weighing solutions to local retailers and small businesses across Sri Lanka.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h5>2012 - Expansion</h5>
+              <p>Expanded product line to include digital scales, bill printing scales, and label printing solutions.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h5>2015 - POS Integration</h5>
+              <p>Launched complete POS systems combining hardware and software for supermarkets and restaurants.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h5>2020 - Digital Transformation</h5>
+              <p>Adopted cloud-based solutions and modern POS platforms for better customer experience.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h5>2024 - Today</h5>
+              <p>Serving 500+ satisfied customers with innovative solutions and 24/7 support across Sri Lanka.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Do</h2>
+          <p>Comprehensive solutions for modern retail and commercial operations</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-speedometer2"></i>
+              </div>
+              <h5 class="mb-3">Precision Weighing</h5>
+              <p class="mb-0">Trade-approved scales, platform balances and industrial solutions for every use-case. Accurate measurements you can trust.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-cash-coin"></i>
+              </div>
+              <h5 class="mb-3">POS & Billing</h5>
+              <p class="mb-0">Full point-of-sale systems combining hardware and software. Perfectly tailored for supermarkets, pharmacies, and restaurants.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+              <h5 class="mb-3">Installation & Support</h5>
+              <p class="mb-0">On-site installation, staff training and local maintenance. We ensure your system runs smoothly 24/7.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-printer"></i>
+              </div>
+              <h5 class="mb-3">Label & Bill Printing</h5>
+              <p class="mb-0">Specialized scales with integrated printing for labels and bills. Perfect for supermarkets and merchants.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-graph-up"></i>
+              </div>
+              <h5 class="mb-3">Analytics & Reporting</h5>
+              <p class="mb-0">Real-time sales reports and inventory insights to help you make better business decisions.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-telephone"></i>
+              </div>
+              <h5 class="mb-3">Customer Support</h5>
+              <p class="mb-0">Dedicated support team ready to assist with installations, training, and technical issues anytime.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Values Section -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Values</h2>
+          <p>What drives us to deliver the best solutions every day</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8 offset-lg-2">
+            <div class="value-item">
+              <div class="value-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <div>
+                <h5>Reliability</h5>
+                <p class="mb-0">We stand behind every product we sell and every system we install. Your trust is our foundation.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <i class="bi bi-lightbulb"></i>
+              </div>
+              <div>
+                <h5>Practicality</h5>
+                <p class="mb-0">Solutions designed to be easy to use and maintain. Complex technology, simple operation.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <i class="bi bi-hand-thumbs-up"></i>
+              </div>
+              <div>
+                <h5>Local Support</h5>
+                <p class="mb-0">Fast, friendly service across Sri Lanka. We know local businesses because we serve them every day.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <i class="bi bi-star"></i>
+              </div>
+              <div>
+                <h5>Quality First</h5>
+                <p class="mb-0">Every product is selected for durability and accuracy. We believe in doing things right the first time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Sagaki?</h2>
+          <p>What sets us apart from the competition</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm" style="border-top: 4px solid #0d6efd !important;">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-checkmark-circle-fill text-primary" style="font-size: 1.5rem; flex-shrink: 0;"></i>
+                  <div>
+                    <h6 class="mb-2">Expert Selection</h6>
+                    <p class="mb-0 text-muted">Products selected for durability, accuracy, and proven performance in real-world conditions.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm" style="border-top: 4px solid #0d6efd !important;">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-checkmark-circle-fill text-primary" style="font-size: 1.5rem; flex-shrink: 0;"></i>
+                  <div>
+                    <h6 class="mb-2">Real Workflows</h6>
+                    <p class="mb-0 text-muted">POS setups configured to match actual business workflows from label printing to inventory reporting.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm" style="border-top: 4px solid #0d6efd !important;">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-checkmark-circle-fill text-primary" style="font-size: 1.5rem; flex-shrink: 0;"></i>
+                  <div>
+                    <h6 class="mb-2">Business Focused</h6>
+                    <p class="mb-0 text-muted">Whether you run a small shop or a busy supermarket, we focus on making technology work for your business.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm" style="border-top: 4px solid #0d6efd !important;">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-checkmark-circle-fill text-primary" style="font-size: 1.5rem; flex-shrink: 0;"></i>
+                  <div>
+                    <h6 class="mb-2">Local Expertise</h6>
+                    <p class="mb-0 text-muted">Deep understanding of Sri Lankan business environment and customer needs ensures perfect fit solutions.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Get answers to common questions about our products and services</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-8 offset-lg-2">
+            <div class="accordion" id="faqAccordion">
+              <div class="faq-item">
+                <button class="btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  <div class="d-flex justify-content-between align-items-center w-100">
+                    <span>What types of scales do you offer?</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </div>
+                </button>
+                <div id="faq1" class="collapse" data-bs-parent="#faqAccordion">
+                  <div class="faq-body">
+                    We offer a comprehensive range including digital scales, platform scales, bill printing scales, label printing scales, and ECR (Electronic Cash Registers). Each is selected for durability and accuracy in specific business environments.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  <div class="d-flex justify-content-between align-items-center w-100">
+                    <span>Do you provide installation and training?</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </div>
+                </button>
+                <div id="faq2" class="collapse" data-bs-parent="#faqAccordion">
+                  <div class="faq-body">
+                    Yes! We provide complete on-site installation, staff training, and ongoing technical support. Our team ensures your system is properly configured and your staff is comfortable using it.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  <div class="d-flex justify-content-between align-items-center w-100">
+                    <span>What is the warranty on your products?</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </div>
+                </button>
+                <div id="faq3" class="collapse" data-bs-parent="#faqAccordion">
+                  <div class="faq-body">
+                    Most products come with a 1-2 year warranty depending on the item. We also offer extended warranty and maintenance packages. Contact us for specific details on any product.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  <div class="d-flex justify-content-between align-items-center w-100">
+                    <span>Can you customize POS systems for my business?</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </div>
+                </button>
+                <div id="faq4" class="collapse" data-bs-parent="#faqAccordion">
+                  <div class="faq-body">
+                    Absolutely! We configure POS systems tailored to your specific business needs, whether you're a supermarket, pharmacy, restaurant, or retail store. We work with you to understand your workflow and requirements.
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="btn w-100" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  <div class="d-flex justify-content-between align-items-center w-100">
+                    <span>What kind of customer support do you offer?</span>
+                    <i class="bi bi-chevron-down"></i>
+                  </div>
+                </button>
+                <div id="faq5" class="collapse" data-bs-parent="#faqAccordion">
+                  <div class="faq-body">
+                    We provide 24/7 phone and email support for technical issues, plus regular maintenance services. Our local technicians can visit your location if needed for on-site troubleshooting.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>

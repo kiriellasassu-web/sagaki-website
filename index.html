@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sagaki — Precision Scales & POS</title>
+  <meta name="description" content="Sagaki - Precision weighing scales, POS systems and billing solutions for businesses in Sri Lanka." />
+  <link rel="icon" href="favicon.png" />
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header shadow-sm bg-white">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/SDSlogo.png" alt="SDS logo" class="logo me-2" width="48" height="48" />
+        <span class="brand-title">SAGAKI</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="mx-auto search-form-wrapper">
+          <form class="d-flex search-form" role="search">
+            <div class="search-input-container position-relative flex-grow-1">
+              <input class="form-control form-control-sm" type="search" id="searchInput" placeholder="Search products..." aria-label="Search" autocomplete="off">
+              <div id="searchSuggestions" class="search-suggestions position-absolute w-100">
+                <!-- Suggestions will appear here -->
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-primary ms-2" type="button" id="searchBtn">
+              <i class="bi bi-search"></i>
+            </button>
+          </form>
+        </div>
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pos">POS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+              <i class="bi bi-box-arrow-in-right"></i> Login
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#signupModal">
+              <i class="bi bi-person-plus"></i> Sign up
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-outline-primary position-relative" id="favoritesBtn" data-bs-toggle="modal" data-bs-target="#favoritesModal">
+              <i class="bi bi-heart"></i> Favorites
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="favCount" style="display:none;">0</span>
+            </button>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-primary position-relative" id="cartBtn" data-bs-toggle="modal" data-bs-target="#cartModal">
+              <i class="bi bi-cart3"></i> Cart
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartCount" style="display:none;">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+
+
+  <main class="container my-5">
+    <!-- Hero / Panel -->
+    <section class="hero p-4 rounded-3 mb-4 bg-lightblue">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-8">
+          <h2 class="display-6 text-dark">Precision Scales & Smart POS Systems</h2>
+          <p class="lead text-muted">Solutions for supermarkets, pharmacies, restaurants and industrial operations — billing, label printing, platform scales and full POS installations.</p>
+          <p>
+            <a class="btn btn-primary btn-lg me-2" href="about.html">Learn about Sagaki</a>
+            <a class="btn btn-outline-primary btn-lg" href="products.html">Explore products</a>
+            <button class="btn btn-outline-primary btn-lg ms-2" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+            <button class="btn btn-primary btn-lg ms-2" data-bs-toggle="modal" data-bs-target="#signupModal">Sign up</button>
+          </p>
+        </div>
+        <aside class="col-md-4">
+          <div class="card shadow-sm contact-card">
+            <div class="card-body">
+              <h5 class="card-title">Contact</h5>
+              <p class="mb-1"><strong>Phone:</strong> (+94) 77 734 7090</p>
+              <p class="mb-1"><strong>Email:</strong> <a href="mailto:info@sdsweighingsystems.lk">info@sdsweighingsystems.lk</a></p>
+              <p class="mb-2"><strong>Address:</strong> No. 8/7 Gemumu Mawatha, Meddegama, Kirindhiwela</p>
+              <a class="btn btn-sm btn-outline-primary" href="#contact">Send a message</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+<section class="featured-squares mb-5">
+  <h3 class="mb-4">Featured Categories</h3>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-3">
+      <div class="square-card img1" onclick="window.location.href='products.html'" style="cursor:pointer;">
+        <div class="square-overlay">
+          <span class="square-label">Digital Scales</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="square-card img2" onclick="window.location.href='products.html'" style="cursor:pointer;">
+        <div class="square-overlay">
+          <span class="square-label">Bill Printing</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="square-card img3" onclick="window.location.href='products.html'" style="cursor:pointer;">
+        <div class="square-overlay">
+          <span class="square-label">Label Printing</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+      <div class="square-card img4" onclick="window.location.href='products.html'" style="cursor:pointer;">
+        <div class="square-overlay">
+          <span class="square-label">Cash Registers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Hot Products -->
+    <section id="hot-products" class="hot-products mb-5">
+      <h3 class="mb-4">🔥 Hot Products</h3>
+      <div id="hotProductsContainer" class="row g-4">
+        <!-- Hot products will be loaded from script.js -->
+      </div>
+      <div class="text-center mt-4">
+        <a href="products.html" class="btn btn-primary btn-lg">View All Products</a>
+      </div>
+    </section>
+
+    <!-- About snippet -->
+    <section id="about-snippet" class="about-snippet mb-4">
+      <h3>About Sagaki</h3>
+      <p>We combine precision hardware with easy-to-use software to help businesses run smoother and sell smarter.</p>
+      <p><a class="btn btn-sm btn-outline-primary" href="about.html">Read our full story</a></p>
+    </section>
+
+    <!-- Contact form (panel) -->
+    <section id="contact" class="contact-section mb-5">
+      <h3>Get in touch</h3>
+      <p class="mb-3">
+        SAGKI All In One හා සම්බධ වූ ඔබට ස්තූතියි..<br>
+        කරුණාකර ඔබගේ, <br>
+        <strong>ව්‍යාපාරයේ නම:</strong> <strong>ඔබගේ නම:</strong> <strong>ප්‍රදේශය :</strong> <strong>සම්බන්ධ කරගත හැකි දු.අං.:</strong><br>
+        හැකි ඉක්මනින් අපගේ නිළධාරියෙකු ඔබ හා සම්බන්ද වනු ඇත.
+      </p>
+      <p class="mb-3">
+        Thank you for contacting SAGKI All In One.<br>
+        Please provide your,<br>
+        <strong>Business Name:</strong> <strong>Your Name:</strong> <strong>Area:</strong> <strong>Contact No.:</strong><br>
+        A representative will contact you as soon as possible.
+      </p>
+      <p class="mb-3 small">Or call: <strong>075 399 0040</strong> · WhatsApp: <a href="https://wa.me/message/5TO7LERLDM7KK1" target="_blank">https://wa.me/message/5TO7LERLDM7KK1</a></p>
+
+      <form class="contact-form row g-3" action="#" method="post">
+        <div class="col-md-6">
+          <label class="form-label">Business Name
+            <input class="form-control" required name="business" placeholder="Your business name"/>
+          </label>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Your Name
+            <input class="form-control" required name="name" placeholder="Your full name"/>
+          </label>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Area
+            <input class="form-control" required name="area" placeholder="Town / City / Region"/>
+          </label>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Contact No.
+            <input class="form-control" required name="phone" placeholder="e.g. 075 399 0040"/>
+          </label>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Message (optional)
+            <textarea class="form-control" name="message" rows="3" placeholder="Details about your request (optional)"></textarea>
+          </label>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <a class="btn btn-outline-success ms-2" href="https://wa.me/message/5TO7LERLDM7KK1" target="_blank">Send via WhatsApp</a>
+          <button class="btn btn-outline-secondary ms-2" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer bg-primary text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="mb-2 mb-md-0">© Sagaki — All rights reserved</div>
+      <div class="muted small">
+        Phone: (+94) 77 734 7090 · Email: <a class="text-white" href="mailto:info@sdsweighingsystems.lk">info@sdsweighingsystems.lk</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Login to Sagaki</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form class="needs-validation" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" required minlength="6">
+              <div class="invalid-feedback">Enter your password (min 6 chars).</div>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="rememberMe">
+              <label class="form-check-label" for="rememberMe">Remember me</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sign Up Modal -->
+  <div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Create an account</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form class="needs-validation" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">Full name</label>
+              <input type="text" class="form-control" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" required minlength="6">
+              <div class="invalid-feedback">Password must be at least 6 characters.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Confirm password</label>
+              <input type="password" class="form-control" required minlength="6">
+              <div class="invalid-feedback">Passwords must match.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-primary">Sign up</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Details Modal -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="productTitle">Product Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-6">
+              <img id="productImage" src="" alt="Product" class="img-fluid rounded mb-3">
+              <div class="d-flex gap-2">
+                <button class="btn btn-light btn-sm" id="prevImg"><i class="bi bi-chevron-left"></i></button>
+                <button class="btn btn-light btn-sm" id="nextImg"><i class="bi bi-chevron-right"></i></button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h3 id="productName"></h3>
+              <p class="text-muted" id="productCategory"></p>
+              <hr>
+              <h4 class="mb-3">
+                <span id="productPrice">LKR 0</span>
+              </h4>
+              <p id="productDescription" class="mb-3"></p>
+              <div class="mb-3">
+                <label for="quantity" class="form-label">Quantity:</label>
+                <input type="number" id="quantity" class="form-control" value="1" min="1" max="100" style="width:100px;">
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary flex-grow-1" id="addToCartBtn">
+                  <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+                <button class="btn btn-outline-danger" id="addToFavBtn">
+                  <i class="bi bi-heart"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Shopping Cart</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div id="cartItems">
+            <p class="text-center text-muted">Your cart is empty</p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="me-auto" id="cartTotal">Total: LKR 0</div>
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Continue Shopping</button>
+          <button type="button" class="btn btn-primary" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Favorites Modal -->
+  <div class="modal fade" id="favoritesModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">My Favorites</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div id="favoriteItems">
+            <p class="text-center text-muted">No favorites yet</p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="script.js"></script>
